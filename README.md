@@ -1,4 +1,9 @@
-# Developers_Hub-Task_Insurance_Claim_Prediction-Internship-task-
+# Developers_Hub-Task_Insurance_Claim_Prediction-Internship-task
+Data Science &amp; Analytics internship tasks completed for the DevelopersHub Corporation internship program (June 2026).
+
+This repository contains the tasks I completed during my Data Science and Analytics internship at DevelopersHub Corporation.
+
+---
 
 
 ## Task 3: Predicting Insurance Claims Amount
