@@ -15,3 +15,5 @@ In this project, I generated a medical insurance dataset with factors like Age, 
 * The scatter plot clearly shows that smokers have much higher insurance claim amounts compared to non-smokers.
 * Higher BMI and older age also gradually increase the predicted claim money.
 * The regression model successfully calculated the coefficients and performed accurate continuous value predictions.
+
+**Dataset Source:** For this task, I generated the medical insurance data locally using Python script rather than downloading a random CSV from the internet. The data includes realistic metrics like Age, BMI, and Smoker status to calculate the claim payouts. Doing it this way within the notebook ensures that the code runs seamlessly anytime without depending on external links that might expire or break.
